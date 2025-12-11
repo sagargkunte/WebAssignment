@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Resume & Bio-data</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <nav>
+      <a id="link-home" class="active">Home</a>
+      <a id="link-bio">Bio-data</a>
+      <a id="link-resume">Resume</a>
+    </nav>
+
+    <div class="container">
+      <!-- Home Section -->
+      <section id="home" class="active">
+        <h1>Welcome to My Website</h1>
+        <p>
+          This single-page website contains my Bio-data form with live display
+          and a Resume section that uses the same details.
+        </p>
+        <p>
+          Fill the Bio-data section first, then open the Resume section to see
+          the same details there.
+        </p>
+      </section>
+
+      <!-- Bio-data Section -->
+      <section id="bio">
+        <h2>Bio-data</h2>
+        <h3>Enter Your Details</h3>
+        <form id="bioForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+
+          <label for="phone">Phone</label>
+          <input type="text" id="phone" />
+
+          <label for="address">Address</label>
+          <textarea id="address" rows="2"></textarea>
+
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" />
+
+          <label for="gender">Gender</label>
+          <input type="text" id="gender" placeholder="Male/Female/Other" />
+
+          <button type="submit">Show Bio-data & Update Resume</button>
+          <button type="button" id="clearBtn">Clear</button>
+        </form>
+
+        <hr style="margin: 20px 0" />
+
+        <h3>Entered Bio-data</h3>
+        <div id="result">
+          <p>No data entered yet.</p>
+        </div>
+      </section>
+
+      <!-- Resume Section -->
+      <section id="resume">
+        <h2>Resume</h2>
+        <div class="resume-header">
+          <!-- These values will be updated from the form -->
+          <h3 id="res-name">Your Name</h3>
+          <p id="res-contact">
+            Email: your@email.com | Phone: 1234567890 | Address: Your Address
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Career Objective</h4>
+          <p>
+            To obtain a challenging position in a reputable organization to
+            expand and utilize skills and knowledge.
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <ul>
+            <li>
+              B.E. in Computer Science, JNN College Of Engineering, Visvesvaraya Technological University, 2023-27
+            </li>
+            <li>Pre-University / 12th, DVS Composite PU College, 2022-23</li>
+            <li>SSLC / 10th, Loyola English High School, 2020-21</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Technical Skills</h4>
+          <ul>
+            <li>Programming: C, C++, Java, Python, JavaScript, React.js, Node.js, Express.js, EJS</li>
+            <li>Web: HTML, CSS, JavaScript</li>
+            <li>Databases: MySQL, MongoDB</li>
+            <li>Tools: Git/Github, VS Code, Postman</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Projects</h4>
+          <ul>
+            <li>
+              Blog Website – A full-stack web application for blogging 
+            </li>
+            <li>
+              Personal Portfolio Website – Responsive website to showcase
+              projects and skills.
+            </li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Personal Details</h4>
+          <ul>
+            <li>Date of Birth: <span id="res-dob">14-06-2005</span></li>
+            <li>Gender: <span id="res-gender">Male</span></li>
+            <li>Languages Known: English, Hindi, Kannada, Marathi, Urdu</li>
+            <li>Hobbies: Reading, Coding, Cricket</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
